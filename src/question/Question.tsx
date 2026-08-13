@@ -8,10 +8,10 @@ function Question() {
     <div className="question-page">
       
       <p className="question-text">I have a question to ask you🥀</p>
-      <button className="continue-btn" onClick={() => navigate('/proposal')}>
+      <button className="continue-btn" onClick={() => navigate('/propose')}>
         Continue
       </button> 
-      <img src="/media/question.png" alt="Question" className="question-corner-image" />
+      <img src={`${import.meta.env.BASE_URL}media/question.png`} alt="Question" className="question-corner-image" />
     </div>
   )
 }

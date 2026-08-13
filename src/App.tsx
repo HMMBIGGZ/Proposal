@@ -5,11 +5,11 @@ import DatePage from './date/Date'
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/proposal">
       <Routes>
         <Route path="/" element={<Question />} />
-        <Route path="/proposal" element={<Proposal />} />
-        <Route path="/date" element={<DatePage />} />
+        <Route path="/propose/" element={<Proposal />} />
+        <Route path="/date/" element={<DatePage />} />
       </Routes>
     </BrowserRouter>
   )

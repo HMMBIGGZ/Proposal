@@ -1,0 +1,111 @@
+.proposal-page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  gap: 2rem;
+  padding: 6rem 1.5rem 2rem;
+  box-sizing: border-box;
+  background-color: #FFF5F8;
+}
+
+.proposal-corner-image {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 80px;
+  height: auto;
+  max-width: 20vw;
+}
+
+.proposal-text {
+  font-size: 2rem;
+  text-align: center;
+  margin: 0;
+  color: #D6336C;
+}
+
+.proposal-choices {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.choice-btn {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .proposal-page {
+    padding: 5.5rem 1rem 2rem;
+    gap: 1.5rem;
+  }
+
+  .proposal-corner-image {
+    top: 1rem;
+    right: 1rem;
+    width: 60px;
+  }
+
+  .proposal-text {
+    font-size: 1.4rem;
+  }
+
+  .proposal-choices {
+    gap: 1rem;
+  }
+
+  .choice-btn {
+    padding: 0.85rem 1.75rem;
+    font-size: 1rem;
+  }
+
+  .optionless-text {
+    font-size: 0.95rem;
+    padding: 0 0.5rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .proposal-text {
+    font-size: 1.15rem;
+  }
+
+  .choice-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+.choice-btn.yes {
+  background-color: #FF4081;
+  color: #fff;
+}
+
+.choice-btn.yes:hover {
+  background-color: #D6336C;
+}
+
+.choice-btn.no {
+  background-color: #FFB6C1;
+  color: #D6336C;
+}
+
+.choice-btn.no:hover {
+  background-color: #ff8fab;
+  color: #fff;
+}
+
+.optionless-text { 
+  color: #D6336C;
+}
